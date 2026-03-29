@@ -1,8 +1,10 @@
 import express from 'express';
+import cors from 'cors';
 
 import engineRoutes from './routes/engineRoutes';
 
 const app = express();
+app.use(cors());
 const port = process.env.PORT || 4000;
 
 app.use(express.json());
