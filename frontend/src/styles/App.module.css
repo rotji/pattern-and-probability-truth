@@ -1,0 +1,60 @@
+.container {
+  max-width: 520px;
+  margin: 2.5rem auto;
+  background: #23283a;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow);
+  padding: 2rem 2rem 1.5rem 2rem;
+  color: var(--primary-text);
+}
+
+.inputPanel {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+  align-items: center;
+}
+
+.inputPanel input {
+  background: #181c24;
+  border: 1px solid #3a405a;
+  color: var(--primary-text);
+  border-radius: 6px;
+  padding: 0.4rem 0.7rem;
+  width: 110px;
+}
+
+.inputPanel button {
+  min-width: 110px;
+}
+
+.signalList {
+  margin-bottom: 1.2rem;
+  background: #181c24;
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  border: 1px solid #2a2e3d;
+}
+
+.signalList li {
+  margin-bottom: 0.3rem;
+  color: var(--secondary-text);
+}
+
+.resultPanel {
+  margin-top: 1.5rem;
+  background: #181c24;
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  border: 1px solid #2a2e3d;
+  text-align: center;
+  font-size: 1.2rem;
+  color: #4f8cff;
+}
+
+.error {
+  color: #ff4d4f;
+  margin-top: 1.2rem;
+  text-align: center;
+  font-weight: 500;
+}

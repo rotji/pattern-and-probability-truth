@@ -1,0 +1,14 @@
+.header {
+  background: #181c24;
+  color: #fff;
+  padding: 2rem 1rem 1rem 1rem;
+  text-align: center;
+  border-radius: 0 0 12px 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.subtitle {
+  color: #b0b8c9;
+  font-size: 1.1rem;
+  margin-top: 0.5rem;
+}
